@@ -1,0 +1,1 @@
+var e=new Intl.NumberFormat(`en-GB`);function t(t){return e.format(Math.round(t))}function n(e,t=3){if(!e?.length)return``;let n=e.slice(0,t).join(` · `);return e.length>t?`${n} · more`:n}export{n,t};
